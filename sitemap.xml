@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://ahmad-al-zuhair.netlify.app/</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/</loc></url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/ar/</loc></url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/work/gard/</loc></url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/ar/work/gard/</loc></url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/work/taalomy-student/</loc></url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/ar/work/taalomy-student/</loc></url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/work/taalomy-lecturer/</loc></url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/ar/work/taalomy-lecturer/</loc></url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/work/ig-aim/</loc></url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/ar/work/ig-aim/</loc></url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/work/sigma-z-line/</loc></url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/ar/work/sigma-z-line/</loc></url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/work/ig-center/</loc></url>
+<url><loc>https://ahmad-al-zuhair.netlify.app/ar/work/ig-center/</loc></url>
 </urlset>
