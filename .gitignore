@@ -1,2 +1,5 @@
 /.DS_Store
 /ahmad_comprehensive_profile.md
+.DS_Store
+__pycache__/
+node_modules/
