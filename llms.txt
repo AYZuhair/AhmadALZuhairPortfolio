@@ -1,0 +1,43 @@
+# Ahmad Al-Zuhair (أحمد الزهير)
+
+> Full stack developer based in Iraq. مطور ويب وتطبيقات Full Stack في العراق.
+
+I'm a full stack developer in Iraq who also builds AI features. I design, animate and build the screens, help with the backend and connect the two, for web, iPhone and Android, in Arabic as well as English.
+
+أنا مطور Full Stack في العراق، أبني أيضًا ميزات الذكاء الاصطناعي. أصمم الشاشات وأحرّكها وأبنيها، وأساعد في الخادم وأربط بينهما، للويب وآيفون وأندرويد، بالعربية والإنجليزية.
+
+## Projects
+
+- [G.A.R.D](https://ahmad-al-zuhair.netlify.app/work/gard/): You talk, it handles your tasks, notes, reminders and mail. It runs on iPhone, Android and Mac, and our own team uses it at Sigma Z Line.
+- [Taalomy Student](https://ahmad-al-zuhair.netlify.app/work/taalomy-student/): Students see their timetable, join live lessons, hand in quizzes and carry a digital ID, in Arabic first.
+- [Taalomy Lecturer](https://ahmad-al-zuhair.netlify.app/work/taalomy-lecturer/): Lecturers and tutors run intakes, timetables, attendance, grading and payments from one place, with an assistant that does the typing.
+- [IG-AIM](https://ahmad-al-zuhair.netlify.app/work/ig-aim/): Students photograph a handwritten answer and get it marked against the mark scheme, with the reason for every point. It also runs mock papers and speaking practice.
+- [Sigma Z Line](https://ahmad-al-zuhair.netlify.app/work/sigma-z-line/): The website of the software company behind these products. Its backdrop is a sheet of liquid metal that ripples as you move.
+- [IG-Center](https://ahmad-al-zuhair.netlify.app/work/ig-center/): Taalomy's teaching platform, redesigned for IGCSE centres with its own brand, typography and student dashboard.
+
+## المشاريع بالعربية
+
+- [G.A.R.D](https://ahmad-al-zuhair.netlify.app/ar/work/gard/): تتحدث إليه فيتولى مهامك وملاحظاتك وتذكيراتك وبريدك. يعمل على آيفون وأندرويد وماك، ويستخدمه فريقنا في Sigma Z Line.
+- [تعلمي للطالب](https://ahmad-al-zuhair.netlify.app/ar/work/taalomy-student/): يرى الطالب جدوله ويدخل الحصص المباشرة ويسلّم الاختبارات ويحمل هوية رقمية، والعربية أولًا.
+- [تعلمي للمحاضر](https://ahmad-al-zuhair.netlify.app/ar/work/taalomy-lecturer/): يدير المحاضرون والمعلمون الدفعات والجداول والحضور والتصحيح والمدفوعات من مكان واحد، مع مساعد يتولى الكتابة.
+- [IG-AIM](https://ahmad-al-zuhair.netlify.app/ar/work/ig-aim/): يصوّر الطالب إجابته المكتوبة بخط اليد فتُصحَّح وفق نموذج التصحيح مع سبب كل درجة. ويقدّم أيضًا امتحانات تجريبية وتدريبًا على المحادثة.
+- [Sigma Z Line](https://ahmad-al-zuhair.netlify.app/ar/work/sigma-z-line/): موقع شركة البرمجيات التي تقف خلف هذه المنتجات. خلفيته صفحة من معدن سائل تتموج مع حركتك.
+- [IG-Center](https://ahmad-al-zuhair.netlify.app/ar/work/ig-center/): منصة تعلمي التعليمية بعد إعادة تصميمها لمراكز IGCSE، بهوية وخطوط ولوحة طالب خاصة بها.
+
+## Questions
+
+- Where are you based? In Iraq. My team at Sigma Z Line was in Cairo and I worked with them remotely, so working at a distance is normal for me.
+- What can you build? Websites, web apps, and apps for iPhone and Android. I design the screens, animate them and write the front end, then help with the backend and connect the two.
+- Do you build in Arabic? Yes. Arabic is my first language. G.A.R.D, Taalomy, IG-AIM and the Sigma Z Line site all run in Arabic and English, and the whole layout turns right to left.
+- Which of these can I open now? Four of them are live: [Taalomy Student](https://student.taalomy.com), [Taalomy Lecturer](https://lecturer.taalomy.com), [IG-AIM](https://ig-aim.com), [Sigma Z Line](https://www.sigmaz-line.com)
+- أين تقيم؟ في العراق. كان فريقي في Sigma Z Line في القاهرة وعملت معه عن بُعد، فالعمل عن بُعد أمر معتاد لي.
+- ماذا تبني؟ مواقع الويب وتطبيقاتها، وتطبيقات آيفون وأندرويد. أصمم الشاشات وأحرّكها وأبرمج الواجهة، ثم أساعد في الخادم وأربط بينهما.
+- هل تبني بالعربية؟ نعم، العربية لغتي الأم. يعمل G.A.R.D وتعلمي وIG-AIM وموقع Sigma Z Line بالعربية والإنجليزية، وينقلب التخطيط كاملًا من اليمين إلى اليسار.
+- أي هذه المشاريع يمكنني فتحه الآن؟ أربعة منها متاحة الآن: [تعلمي للطالب](https://student.taalomy.com), [تعلمي للمحاضر](https://lecturer.taalomy.com), [IG-AIM](https://ig-aim.com), [Sigma Z Line](https://www.sigmaz-line.com)
+
+## Contact
+
+- Email: ahmadyalzuhair@gmail.com
+- LinkedIn: https://linkedin.com/in/a-zuhair
+- GitHub: https://github.com/AYZuhair
+- CV: https://ahmad-al-zuhair.netlify.app/Ahmad-Al-Zuhair-CV.pdf

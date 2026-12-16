@@ -11,10 +11,11 @@ SITE = {
     "email": "ahmadyalzuhair@gmail.com",
     "linkedin": "https://linkedin.com/in/a-zuhair",
     "github": "https://github.com/AYZuhair",
-    "title": ("Ahmad Al-Zuhair, full stack and AI developer", "أحمد الزهير، مطور متكامل وذكاء اصطناعي"),
+    "job": ("Full stack developer", "مطور ويب وتطبيقات Full Stack"),
+    "title": ("Ahmad Al-Zuhair | Full stack developer in Iraq", "أحمد الزهير | مبرمج ومطور Full Stack في العراق"),
     "description": (
-        "Case studies of G.A.R.D, Taalomy, IG-AIM, the Sigma Z Line site and IG-Center, with real screens from each.",
-        "دراسات حالة لمشاريع G.A.R.D وتعلمي وIG-AIM وموقع Sigma Z Line وIG-Center، مع لقطات حقيقية من كل مشروع.",
+        "Full stack developer based in Iraq. I design and build websites, iPhone and Android apps in Arabic and English. See six projects with real screens.",
+        "مبرمج ومطور Full Stack مقيم في العراق. أصمم وأبرمج مواقع الويب وتطبيقات آيفون وأندرويد بالعربية والإنجليزية. شاهد ستة مشاريع بلقطات حقيقية.",
     ),
     "headline": (
         "I build apps people teach, study and work with.",
@@ -22,7 +23,7 @@ SITE = {
     ),
     "intro": (
         "I'm a full stack developer in Iraq who also builds AI features. I design, animate and build the screens, help with the backend and connect the two, for web, iPhone and Android, in Arabic as well as English.",
-        "أنا مطور متكامل في العراق، أبني أيضًا ميزات الذكاء الاصطناعي. أصمم الشاشات وأحرّكها وأبنيها، وأساعد في الخادم وأربط بينهما، للويب وآيفون وأندرويد، بالعربية والإنجليزية.",
+        "أنا مطور Full Stack في العراق، أبني أيضًا ميزات الذكاء الاصطناعي. أصمم الشاشات وأحرّكها وأبنيها، وأساعد في الخادم وأربط بينهما، للويب وآيفون وأندرويد، بالعربية والإنجليزية.",
     ),
 }
 
@@ -38,8 +39,11 @@ UI = {
     "earlier": ("Earlier work", "أعمال سابقة"),
     "years": ("Work and study, drawn to scale", "العمل والدراسة بمقياس زمني"), "experience": ("Experience", "الخبرة"), "education": ("Education", "التعليم"), "skills": ("What I work with", "الأدوات التي أعمل بها"),
     "contact_h": ("Tell me what you're building.", "حدّثني عمّا تبنيه."),
+    "copy": ("Copy address", "نسخ العنوان"), "copied": ("Copied", "تم النسخ"),
+    "clock": ("Right now in Iraq it's", "الساعة الآن في العراق"),
     "mail": ("Email me", "راسلني"),
     "cv": ("Download my CV", "تنزيل السيرة الذاتية"),
+    "asked": ("Before you write", "قبل أن تراسلني"),
     "indev": ("In development", "قيد التطوير"),
     "notfound": ("That page isn't here.", "هذه الصفحة غير موجودة."),
 }
@@ -78,9 +82,25 @@ EARLIER = [
     ("SZFD", ("A company website with a built-in AI assistant.", "موقع شركة بمساعد ذكاء اصطناعي مدمج."), ""),
 ]
 
+# Short answers people and answer engines look for. (question, answer, [(link text, address)])
+ASKED = [
+    (("Where are you based?", "أين تقيم؟"),
+     ("In Iraq. My team at Sigma Z Line was in Cairo and I worked with them remotely, so working at a distance is normal for me.",
+      "في العراق. كان فريقي في Sigma Z Line في القاهرة وعملت معه عن بُعد، فالعمل عن بُعد أمر معتاد لي."), []),
+    (("What can you build?", "ماذا تبني؟"),
+     ("Websites, web apps, and apps for iPhone and Android. I design the screens, animate them and write the front end, then help with the backend and connect the two.",
+      "مواقع الويب وتطبيقاتها، وتطبيقات آيفون وأندرويد. أصمم الشاشات وأحرّكها وأبرمج الواجهة، ثم أساعد في الخادم وأربط بينهما."), []),
+    (("Do you build in Arabic?", "هل تبني بالعربية؟"),
+     ("Yes. Arabic is my first language. G.A.R.D, Taalomy, IG-AIM and the Sigma Z Line site all run in Arabic and English, and the whole layout turns right to left.",
+      "نعم، العربية لغتي الأم. يعمل G.A.R.D وتعلمي وIG-AIM وموقع Sigma Z Line بالعربية والإنجليزية، وينقلب التخطيط كاملًا من اليمين إلى اليسار."), []),
+    (("Which of these can I open now?", "أي هذه المشاريع يمكنني فتحه الآن؟"),
+     ("Four of them are live:", "أربعة منها متاحة الآن:"),
+     [(("Taalomy Student", "تعلمي للطالب"), "https://student.taalomy.com"), (("Taalomy Lecturer", "تعلمي للمحاضر"), "https://lecturer.taalomy.com"), (("IG-AIM", "IG-AIM"), "https://ig-aim.com"), (("Sigma Z Line", "Sigma Z Line"), "https://www.sigmaz-line.com")]),
+]
+
 PROJECTS = [
     {
-        "slug": "gard", "name": ("G.A.R.D", "G.A.R.D"), "theme": "gard", "logo": "gard",
+        "slug": "gard", "kind": ("voice assistant app", "تطبيق مساعد صوتي"), "name": ("G.A.R.D", "G.A.R.D"), "theme": "gard", "logo": "gard",
         "line": ("A voice assistant that gets on with it.", "مساعد صوتي يُنجز ولا يكتفي بالكلام."),
         "summary": (
             "You talk, it handles your tasks, notes, reminders and mail. It runs on iPhone, Android and Mac, and our own team uses it at Sigma Z Line.",
@@ -109,7 +129,7 @@ PROJECTS = [
         "film": {"src": "gard-walk", "cap": ("Opening the app, recorded with sample data, 13 seconds", "فتح التطبيق، مسجّل ببيانات تجريبية، 13 ثانية")},
     },
     {
-        "slug": "taalomy-student", "name": ("Taalomy Student", "تعلمي للطالب"), "theme": "taalomy", "logo": "",
+        "slug": "taalomy-student", "kind": ("learning app for students", "تطبيق تعليمي للطلاب"), "name": ("Taalomy Student", "تعلمي للطالب"), "theme": "taalomy", "logo": "",
         "line": ("Every class a student has, in one app.", "كل حصص الطالب في تطبيق واحد."),
         "summary": (
             "Students see their timetable, join live lessons, hand in quizzes and carry a digital ID, in Arabic first.",
@@ -141,7 +161,7 @@ PROJECTS = [
         "film": None,
     },
     {
-        "slug": "taalomy-lecturer", "name": ("Taalomy Lecturer", "تعلمي للمحاضر"), "theme": "lecturer", "logo": "",
+        "slug": "taalomy-lecturer", "kind": ("teaching platform", "منصة لإدارة التدريس"), "name": ("Taalomy Lecturer", "تعلمي للمحاضر"), "theme": "lecturer", "logo": "",
         "line": ("Run your classes. Skip the admin.", "أدر فصولك واترك الأعمال الورقية."),
         "summary": (
             "Lecturers and tutors run intakes, timetables, attendance, grading and payments from one place, with an assistant that does the typing.",
@@ -172,7 +192,7 @@ PROJECTS = [
         "film": None,
     },
     {
-        "slug": "ig-aim", "name": ("IG-AIM", "IG-AIM"), "theme": "igaim", "logo": "igaim/logo",
+        "slug": "ig-aim", "kind": ("IGCSE study and marking site", "موقع مذاكرة وتصحيح IGCSE"), "name": ("IG-AIM", "IG-AIM"), "theme": "igaim", "logo": "igaim/logo",
         "line": ("IGCSE study, every mark explained.", "مذاكرة IGCSE، كل درجة لها سبب."),
         "summary": (
             "Students photograph a handwritten answer and get it marked against the mark scheme, with the reason for every point. It also runs mock papers and speaking practice.",
@@ -202,7 +222,7 @@ PROJECTS = [
         "film": None,
     },
     {
-        "slug": "sigma-z-line", "name": ("Sigma Z Line", "Sigma Z Line"), "theme": "sigma", "logo": "",
+        "slug": "sigma-z-line", "kind": ("3D company website", "موقع شركة ثلاثي الأبعاد"), "name": ("Sigma Z Line", "Sigma Z Line"), "theme": "sigma", "logo": "",
         "line": ("A company site you can disturb with a finger.", "موقع شركة يتموّج تحت إصبعك."),
         "summary": (
             "The website of the software company behind these products. Its backdrop is a sheet of liquid metal that ripples as you move.",
@@ -227,7 +247,7 @@ PROJECTS = [
         "film": None,
     },
     {
-        "slug": "ig-center", "name": ("IG-Center", "IG-Center"), "theme": "igcenter", "logo": "", "indev": True,
+        "slug": "ig-center", "kind": ("platform for IGCSE centres", "منصة لمراكز IGCSE"), "name": ("IG-Center", "IG-Center"), "theme": "igcenter", "logo": "", "indev": True,
         "line": ("A quieter workspace for tutors and centres.", "مساحة عمل أهدأ للمعلمين والمراكز."),
         "summary": (
             "Taalomy's teaching platform, redesigned for IGCSE centres with its own brand, typography and student dashboard.",
